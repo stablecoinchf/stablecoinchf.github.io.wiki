@@ -1,0 +1,3 @@
+# bitCHF Prototype
+
+test
