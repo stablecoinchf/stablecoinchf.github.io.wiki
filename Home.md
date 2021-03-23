@@ -13,16 +13,16 @@ The prototype for bitCHF has been implemented in Solidity programming language a
 ### Financial instruments
 
 *  bitCHF currency - ERC20 main token which replicates the value of the Swiss Franc currency.
-hfghhgfhf
+> hfghhgfhf
 * bitCHF share - ERC20 token for investors which periodically distributes dividends
-hhgfhgfhgf
+> hhgfhgfhgf
 * bitCHF convertible bond - ERC20 token designed to help controlling the price of the cryptocurrency
-hghgfhgf
+> hghgfhgf
 
 ### External Interfaces
 
 ***
 
-* Replication of the CHF/ETH Exchange rate
+## Replication of the CHF/ETH Exchange rate
 
 
