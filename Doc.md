@@ -1,4 +1,4 @@
-# bitCHF Prototype
+# System Documentation
 
 ## Introduction 
 
@@ -21,6 +21,16 @@ The prototype for bitCHF has been implemented in Solidity programming language a
 * bitCHF convertible bond - ERC20 token designed to help controlling the price of the cryptocurrency
 > blablabla
 
+### Money pools
+* Collaterals
+> blablabla
+* Investments
+> blablabla
+* Operations
+> blablabla
+* Dividends
+> blablabla
+
 ### External Interfaces
 
 * Exchange rates
@@ -28,15 +38,18 @@ The prototype for bitCHF has been implemented in Solidity programming language a
 * Price
 > blablabla
 
-### Important indicators
+## Price stabilisation methods
+
+* Increasing price
+> blablabla
+* Falling price
+> blablabla
+
+## Health indicators
 * Price
 > blablabla
 * Balance 
 > blablabla
 * Collateral level
 > blablabla
-
-***
-
-## Price Stabilisation
 
