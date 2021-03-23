@@ -1,5 +1,3 @@
-# System Documentation
-
 ## Introduction 
 
 bitCHF is a proof of concept for Swiss Franc based algorithmically crypto-collateralized stablecoin. The aim of bitCHF is to provide easy accessible, exchangeable and tradable crypto-currency which replicates the value of Swiss Franc. 
