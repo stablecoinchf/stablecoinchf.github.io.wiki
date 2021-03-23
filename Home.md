@@ -5,7 +5,9 @@ bitCHF is a proof of concept for Swiss Franc based algorithmically crypto-collat
 The prototype for bitCHF has been implemented in Solidity programming language as ERC20 token and launched on Ethereum Rinkeby test Blockchain. It is accessible for everyone and ready for evaluation.
 
 * Components of the bitCHF System
-> bitCHF currency - ERC20 main token which replicates the value of the Swiss Franc currency.
+
+***
+ bitCHF currency - ERC20 main token which replicates the value of the Swiss Franc currency.
 hfghhgfhf
 > bitCHF share - ERC20 token for investors which periodically distributes dividends
 hhgfhgfhgf
