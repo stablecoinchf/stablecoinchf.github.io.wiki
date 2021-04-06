@@ -40,7 +40,7 @@ The prototype for bitCHF has been implemented in Solidity programming language a
 * Tax on dividends
 > Dividends will be payed in bitCHF, but collecting dividends will be taxed with Ether (20% in the demo version).
 * Tax on Bonds conversion
-In case the price came back to 100% after a drop and the holder of a dividend is allegeable for converting the Bond to bitCHF and share, the tax of 20% in Ether will be payed during the conversion process. For Example. The Price drops to 90%. The user buys a Bond with a discount Price of 70% which is 63% (0.7*90%). In case the price comes back to 100% the bond holder earns 37%. The win is taxed with 7.4% (0.2 *37%) during the conversion process. The tax is to be payed in Ether.
+> In case the price came back to 100% after a drop and the holder of a dividend is allegeable for converting the Bond to bitCHF and share, the tax of 20% in Ether will be payed during the conversion process. For Example. The Price drops to 90%. The user buys a Bond with a discount Price of 70% which is 63% (0.7*90%). In case the price comes back to 100% the bond holder earns 37%. The win is taxed with 7.4% (0.2 *37%) during the conversion process. The tax is to be payed in Ether.
 
 ### External Interfaces
 
