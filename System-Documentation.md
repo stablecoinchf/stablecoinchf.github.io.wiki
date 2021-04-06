@@ -55,7 +55,7 @@ https://docs.chain.link/docs/ethereum-addresses#mainnet
 ## Price stabilisation methods
 
 * Increasing price
-> blablabla
+> The system is constantly selling bitCHF with a price of 102% CHF. Arbitrage possibilities will assure that the price will not significantly exceed the level of 102%.
 * Falling price
-> blablabla
-
+> Based on the Quantity Theory of Money which ties long-run price levels to the supply and demand for money the system is reducing the amount of bitCHF in case of price drops. The system is monitoring not only the price but also the trading volume. In case of price drops under 98% of CHF and relitively small trading volume System buys bitCHF using its collaterals. In case of price drops acompanied with relativelly big trading volume the system is additionally selling convertible bonds. All bitCHF's collected by the system are being destroyed and so the supply of bitCHF is reduced which will cause 
+the reise of the price.
