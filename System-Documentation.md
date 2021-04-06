@@ -50,7 +50,7 @@ For example. The dividend money pool is not empty and dividends will be distribu
 > ETH/USD and CHF/USD echange rates are provided by the chainlink:
 https://docs.chain.link/docs/ethereum-addresses#mainnet
 * Price of bitCHF
-> The current price will be provided by the trading platform. In the demo version with implemented a price simulator which moves the price from 97% to 103% of CHF and back during one hour.
+> The current price will be provided by the trading platform. In the demo version we have implemented a price simulator which moves the price from 97% to 103% of CHF and back during one hour.
 
 ## Price stabilisation methods
 
