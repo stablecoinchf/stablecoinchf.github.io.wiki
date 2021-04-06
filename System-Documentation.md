@@ -17,9 +17,9 @@ The prototype for bitCHF has been implemented in Solidity programming language a
 *  bitCHF currency - crypto-currency which replicates the value of the Swiss Franc currency.
 > Implemented as ERC20 token
 * bitCHF share - token for investors which periodically distributes dividends
-> The productive version will be implemented as exchangable and tradable ERC20 token. Shares will be solde during ICO. The holder of the share will periodically get right to collect dividends. 
-* bitCHF convertible bond - ERC20 token designed to help controlling the price of the cryptocurrency
-> blablabla
+> The productive version will be implemented as exchangable and tradable ERC20 token. Shares will be sold during ICO. The holder of the share will periodically get right to collect dividends. The amount of dividend is dependent to the colleterization level. 
+* bitCHF convertible bond - asset designed to help controlling the price of the cryptocurrency
+> The productive version will be implemented as exchangable and tradable ERC20 token. In case of signifficant price drop the contract is selling bonds with discount price payed in bitCHF. Collected bitCHF's are destroyed. When the price is back to the target value of 100% the holder of the bond is getting back the nominal value of 100% plus some amount of shares.
 
 ### Money pools
 * Collaterals
