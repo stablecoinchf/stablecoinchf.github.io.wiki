@@ -15,7 +15,7 @@ The prototype for bitCHF has been implemented in Solidity programming language a
 ### Financial instruments
 
 *  bitCHF currency - crypto-currency which replicates the value of the Swiss Franc currency.
-> Implemented as ERC20 token
+> Implemented as exchangable and tradable ERC20 token
 * bitCHF share - token for investors which periodically distributes dividends
 > The productive version will be implemented as exchangable and tradable ERC20 token. Shares will be sold during ICO. The holder of the share will periodically get right to collect dividends. The amount of dividend is dependent to the colleterization level. 
 * bitCHF convertible bond - asset designed to help controlling the price of the cryptocurrency
