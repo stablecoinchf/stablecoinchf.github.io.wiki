@@ -45,11 +45,3 @@ The prototype for bitCHF has been implemented in Solidity programming language a
 * Falling price
 > blablabla
 
-## Health indicators
-* Price
-> blablabla
-* Balance 
-> blablabla
-* Collateral level
-> blablabla
-
