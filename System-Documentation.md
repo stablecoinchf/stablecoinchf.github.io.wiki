@@ -19,17 +19,28 @@ The prototype for bitCHF has been implemented in Solidity programming language a
 * bitCHF share - token for investors which periodically distributes dividends
 > The productive version will be implemented as exchangable and tradable ERC20 token. Shares will be sold during ICO. The holder of the share will periodically get right to collect dividends. The amount of dividend is dependent to the colleterization level. 
 * bitCHF convertible bond - asset designed to help controlling the price of the cryptocurrency
-> The productive version will be implemented as exchangable and tradable ERC20 token. In case of signifficant price drop the contract is selling bonds with discount price payed in bitCHF. Collected bitCHF's are destroyed. When the price is back to the target value of 100% the holder of the bond is getting back the nominal value of 100% plus some amount of shares.
+> The productive version will be implemented as exchangable and tradable ERC20 token. In case of signifficant price drop the contract is selling bonds with discount price payed in bitCHF. Collected bitCHF's are destroyed. When the price is back to the target value of 100% the holder of the bond is can convert the bond to bitCHF with the nominal value of 100% plus some amount of shares.
 
 ### Money pools
-* Collaterals
-> blablabla
+* Collaterals : 90% of all incomes
+> Financial resources backing up the value of the stable coin. 
 * Investments
-> blablabla
-* Operations
-> blablabla
-* Dividends
-> blablabla
+> Financial Resources collected during the ICO (Initial Coin Offering)
+* Operations : 5% of all incomes
+> Financial Resources securing the system manitenance and development
+* Dividends : 5% of all incomes
+> Financial Resources payed back to the shareholders
+
+
+### Financial Incomes
+* Selling, buying bitCHF with spread
+> The System is constantly selling bitCHF with a price of 102% of CHF. On the other hand the system will be buying back bitCHF with a price lower than 98% of CHF. The spread between buy and sell price privides added vfinancial alue to the system.
+* Transaction fees
+> A small transaction fees of around 0.2 % will provided additional finnacual resources to the system.
+* Tax on dividends
+> Dividends will be payed in bitCHF, but collecting dividends will be taxed with Ether (20% in the demo version).
+* Tax on Bonds covnersion
+In case the price came back to 100% 
 
 ### External Interfaces
 
