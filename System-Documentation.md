@@ -25,7 +25,7 @@ The prototype for bitCHF has been implemented in Solidity programming language a
 * Collaterals : 90% of all incomes
 > Financial resources backing up the value of the stable coin. 
 * Investments
-> Financial Resources collected during the ICO (Initial Coin Offering)
+> Financial Resources collected during the ICO (Initial Coin Offering). 
 * Operations : 5% of all incomes
 > Financial Resources securing the system manitenance and development
 * Dividends : 5% of all incomes
