@@ -34,7 +34,7 @@ The prototype for bitCHF has been implemented in Solidity programming language a
 
 ### Financial Incomes
 * Selling, buying bitCHF with spread
-> The System is constantly selling bitCHF with a price of 102% of CHF. On the other hand the system will be buying back bitCHF with a price lower than 98% of CHF. The spread between buy and sell price privides added vfinancial alue to the system.
+> The System is constantly selling bitCHF with a price of 102% of CHF. On the other hand the system will be buying back bitCHF with a price lower than 98% of CHF. The spread between buy and sell price provides added financial value to the system.
 * Transaction fee 0.2%
 > A small transaction fees of around 0.2 % will provided additional financial resources to the system.
 For example if the bitCHF holder is selling 1000 bitCHF, 2 CHF (0.002 * 1000) will be collected by the system in Ether.
